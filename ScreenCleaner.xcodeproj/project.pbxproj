@@ -50,8 +50,7 @@
 		AA0000000000000000000008 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA0000000000000000000014 /* Assets.xcassets */,
-		AA0000000000000000000004 /* ScreenCleaner.app */,
+				AA0000000000000000000004 /* ScreenCleaner.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
