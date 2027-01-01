@@ -223,7 +223,7 @@
 
 /* Begin XCConfigurationList section */
 		AA000000000000000000000A /* Build configuration list for PBXNativeTarget "ScreenCleaner" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA0000000000000000000011 /* Debug */,
 				AA0000000000000000000012 /* Release */,
@@ -232,7 +232,7 @@
 			defaultConfigurationName = Release;
 		};
 		AA000000000000000000000E /* Build configuration list for PBXProject "ScreenCleaner" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				AA000000000000000000000F /* Debug */,
 				AA0000000000000000000010 /* Release */,
