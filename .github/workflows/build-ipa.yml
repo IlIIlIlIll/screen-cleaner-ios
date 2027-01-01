@@ -1,0 +1,52 @@
+name: Build IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build unsigned app
+        run: |
+          xcodebuild \
+            -project ScreenCleaner.xcodeproj \
+            -scheme ScreenCleaner \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Package IPA
+        run: |
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/ScreenCleaner.app Payload/
+          zip -r ScreenCleaner.ipa Payload
+          ls -lh ScreenCleaner.ipa
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ScreenCleaner-ipa
+          path: ScreenCleaner.ipa
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0
+          name: 擦屏 v1.0
+          body: |
+            打开后屏幕全黑、亮度降到最低，方便清洁屏幕。
+            长按屏幕任意位置 3 秒退出，退出时自动恢复亮度。
+            IPA 未签名，需自行签名后安装。
+          files: ScreenCleaner.ipa
