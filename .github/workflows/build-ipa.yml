@@ -43,8 +43,8 @@ jobs:
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.2
-          name: 擦屏 v1.0.2
+          tag_name: v1.0.3
+          name: 擦屏 v1.0.3
           body: |
             打开后屏幕全黑，方便清洁屏幕。
             长按屏幕任意位置 3 秒退出，
