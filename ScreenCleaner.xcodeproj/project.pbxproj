@@ -50,7 +50,7 @@
 		AA0000000000000000000008 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA0000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+				AA0000000000000000000014 /* Assets.xcassets */,
 		AA0000000000000000000004 /* ScreenCleaner.app */,
 			);
 			name = Products;
@@ -73,7 +73,7 @@
 			);
 			name = ScreenCleaner;
 			productName = ScreenCleaner;
-			productReference = AA0000000000000000000014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+			productReference = AA0000000000000000000004 /* ScreenCleaner.app */;
 		AA0000000000000000000004 /* ScreenCleaner.app */;
 			productType = "com.apple.product-type.application";
 		};
